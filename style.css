@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    padding: 25px 0;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #b026ff;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.highlight {
+    color: #b026ff;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cfcfcf;
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+/* CARDS */
+
+.card {
+    background: linear-gradient(145deg, #111, #161616);
+    border: 1px solid #252525;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #7e22ce;
+    transform: translateY(-3px);
+}
+
+.card h2 {
+    color: #c084fc;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.card p {
+    color: #d4d4d4;
+    line-height: 1.9;
+}
+
+/* TECH TAGS */
+
+.tech-container {
+    margin-top: 25px;
+}
+
+.tech {
+    display: inline-block;
+    padding: 12px 18px;
+    background: #2b1141;
+    border: 1px solid #7e22ce;
+    border-radius: 10px;
+    margin: 8px;
+    font-size: 14px;
+}
+
+/* GRID */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+/* MINI CARDS */
+
+.mini-card {
+    background-color: #151515;
+    border: 1px solid #262626;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.mini-card h3 {
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 50px 0;
+    color: #7c7c7c;
+    font-size: 14px;
+}
+
